@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Information Portal</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="logo">SP</span> Student Portal</div>
+  <nav>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#profile">Profile</a>
+    <a href="#courses">Courses</a>
+    <a href="#results">Results</a>
+    <a href="#attendance">Attendance</a>
+    <a href="#notices">Notices</a>
+  </nav>
+</header>
+
+<main>
+  <section id="dashboard" class="hero">
+    <div>
+      <p class="eyebrow">Welcome back</p>
+      <h1>Aarav Sharma</h1>
+      <p class="sub">B.Tech Computer Science · Semester 5 · Roll No. CS2023-041</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><strong>8.7</strong><span>CGPA</span></div>
+      <div class="stat"><strong>92%</strong><span>Attendance</span></div>
+      <div class="stat"><strong>6</strong><span>Courses</span></div>
+      <div class="stat"><strong>₹0</strong><span>Fees Due</span></div>
+    </div>
+  </section>
+
+  <section id="profile" class="card">
+    <h2>Student Profile</h2>
+    <div class="grid2">
+      <dl>
+        <dt>Full Name</dt><dd>Aarav Sharma</dd>
+        <dt>Date of Birth</dt><dd>14 March 2005</dd>
+        <dt>Email</dt><dd>aarav.sharma@college.edu</dd>
+        <dt>Phone</dt><dd>+91 98765 43210</dd>
+      </dl>
+      <dl>
+        <dt>Department</dt><dd>Computer Science</dd>
+        <dt>Advisor</dt><dd>Dr. Meera Iyer</dd>
+        <dt>Blood Group</dt><dd>B+</dd>
+        <dt>Address</dt><dd>12 MG Road, Bengaluru</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section id="courses" class="card">
+    <h2>Enrolled Courses</h2>
+    <div class="courses">
+      <article><h3>Data Structures</h3><p>CS301 · Prof. Rao · 4 credits</p></article>
+      <article><h3>Operating Systems</h3><p>CS302 · Prof. Khan · 4 credits</p></article>
+      <article><h3>Database Systems</h3><p>CS303 · Prof. Das · 3 credits</p></article>
+      <article><h3>Computer Networks</h3><p>CS304 · Prof. Nair · 3 credits</p></article>
+      <article><h3>Web Technologies</h3><p>CS305 · Prof. Paul · 3 credits</p></article>
+      <article><h3>Mathematics III</h3><p>MA301 · Prof. Gupta · 4 credits</p></article>
+    </div>
+  </section>
+
+  <div class="split">
+    <section id="results" class="card">
+      <h2>Semester Results</h2>
+      <table>
+        <thead><tr><th>Semester</th><th>SGPA</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>Semester 1</td><td>8.4</td><td><span class="pill ok">Pass</span></td></tr>
+          <tr><td>Semester 2</td><td>8.6</td><td><span class="pill ok">Pass</span></td></tr>
+          <tr><td>Semester 3</td><td>8.9</td><td><span class="pill ok">Pass</span></td></tr>
+          <tr><td>Semester 4</td><td>8.8</td><td><span class="pill ok">Pass</span></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="attendance" class="card">
+      <h2>Attendance</h2>
+      <div class="bar"><span>Data Structures</span><div><i style="width:95%"></i></div><b>95%</b></div>
+      <div class="bar"><span>Operating Systems</span><div><i style="width:90%"></i></div><b>90%</b></div>
+      <div class="bar"><span>Database Systems</span><div><i style="width:88%"></i></div><b>88%</b></div>
+      <div class="bar"><span>Computer Networks</span><div><i style="width:96%"></i></div><b>96%</b></div>
+      <div class="bar"><span>Web Technologies</span><div><i style="width:93%"></i></div><b>93%</b></div>
+    </section>
+  </div>
+
+  <section id="notices" class="card">
+    <h2>Notice Board</h2>
+    <ul class="notices">
+      <li><time>10 Dec</time> Mid-semester exams begin. Timetable posted on the notice board.</li>
+      <li><time>15 Dec</time> Last date to register for the coding hackathon.</li>
+      <li><time>22 Dec</time> Winter break starts. Classes resume 2 January.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>© 2026 Student Information Portal · Built with HTML &amp; CSS</footer>
+</body>
+</html>
